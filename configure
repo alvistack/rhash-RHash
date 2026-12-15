@@ -272,10 +272,6 @@ for OPT do
     --extra-ldflags=*)
       BUILD_EXTRA_LDFLAGS="$BUILD_EXTRA_LDFLAGS "${OPT#*=}""
       ;;
-    *)
-      echo "unknown option $OPT"
-      exit 1
-      ;;
   esac
 done
 
